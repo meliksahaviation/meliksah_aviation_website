@@ -32,7 +32,7 @@ ${page.noindex?'  <meta name="robots" content="noindex">':''}
   <meta name="twitter:card" content="summary">
   <link rel="icon" href="${logoPath}" type="image/png">
   <link rel="icon" href="assets/favicon-transparent-v2.svg" type="image/svg+xml" sizes="any">
-  <link rel="stylesheet" href="styles.css?v=4">
+  <link rel="stylesheet" href="styles.css?v=${page.file==='ylsy-atlas-gizlilik.html'?'atlas-privacy-20261130':'4'}">
   <script type="application/ld+json">${JSON.stringify(schema)}</script>
   <script src="script.js" defer></script>
 </head>
