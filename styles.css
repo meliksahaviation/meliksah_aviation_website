@@ -361,3 +361,8 @@ select{appearance:none;padding-right:42px}
 @media(max-width:360px){
   p:not(.eyebrow),.lede,details>p{ text-align:start;hyphens:manual }
 }
+
+/* Policy language links stay readable on the existing dark page header. */
+.page-head .privacy-language{border-bottom-color:#ffffff30}
+.page-head .privacy-language a{color:#dce8f5}
+.page-head .privacy-language a:hover{color:#fff}
