@@ -30,8 +30,9 @@ ${page.noindex?'  <meta name="robots" content="noindex">':''}
   <meta property="og:url" content="${canonical}">
   <meta property="og:image" content="${site.url}/${logoPath}">
   <meta name="twitter:card" content="summary">
-  <link rel="icon" href="${logoPath}" type="image/png">
-  <link rel="icon" href="assets/favicon-transparent-v2.svg" type="image/svg+xml" sizes="any">
+  <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="assets/favicon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" sizes="180x180">
   <link rel="stylesheet" href="styles.css?v=${page.file==='ylsy-atlas-gizlilik.html'?'atlas-privacy-20261130':'4'}">
   <script type="application/ld+json">${JSON.stringify(schema)}</script>
   <script src="script.js" defer></script>
