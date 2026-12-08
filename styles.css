@@ -371,3 +371,13 @@ select{appearance:none;padding-right:42px}
 .prose[lang] p{text-align:start;hyphens:auto}.prose[lang] section{scroll-margin-top:100px}.prose[lang] code{overflow-wrap:anywhere;font-size:.9em}
 
 .atlas-download-note{color:#adc1dc;font-size:.88rem;margin-top:18px}.atlas-product-links{display:flex;flex-wrap:wrap;gap:24px;margin-top:18px}.atlas-product-links a{color:#dce8f5;font-size:.92rem}
+
+/* Compact platform choices with familiar marks and a clear text hierarchy. */
+.atlas-downloads{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px;max-width:650px}
+.platform-download{display:flex;align-items:center;justify-content:center;gap:12px;min-height:76px;padding:15px 17px;border:1px solid #486278;border-radius:12px;background:#102337;color:#edf5fc;text-decoration:none;transition:background .16s,border-color .16s,transform .16s}
+.platform-download>svg{width:28px;height:30px;flex:none}.platform-download>span{display:grid;gap:5px;min-width:0}.platform-download strong{font-size:.94rem;line-height:1.2;font-weight:650;white-space:nowrap}.platform-download small{font-size:.74rem;line-height:1.25;color:#afc1d0;white-space:nowrap}
+.platform-windows{background:#f4f9ff;border-color:#f4f9ff;color:#0a2540}.platform-windows>svg{color:#087cce}.platform-windows small{color:#4c6378}
+.platform-download:hover{background:#18364e;border-color:#6ab5d8;transform:translateY(-2px)}.platform-windows:hover{background:#ddecfa;color:#0a2540}.platform-download:focus-visible{outline:3px solid #6fdcff;outline-offset:4px}
+.atlas-hero .atlas-download-note{font-size:.8rem;line-height:1.7;text-align:start;max-width:630px;margin-top:15px;color:#adc1dc}.atlas-product-links{gap:24px;margin-top:18px}.atlas-product-links a{text-underline-offset:5px}
+@media(max-width:600px){.atlas-downloads{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.platform-windows{grid-column:1/-1}.platform-download{min-height:70px;padding:13px 12px;gap:11px}.platform-download>svg{width:25px;height:28px}.platform-download strong{font-size:.9rem}.platform-download small{font-size:.71rem}}
+@media(prefers-reduced-motion:reduce){.platform-download{transition:none}.platform-download:hover{transform:none}}

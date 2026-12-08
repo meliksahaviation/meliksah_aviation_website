@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import { writeFile, mkdir, readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { resolve, dirname } from 'node:path';
@@ -5,6 +6,7 @@ import { site } from '../src/site.mjs';
 import { pages } from '../src/pages.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+const cssVersion = createHash('sha256').update(await readFile(resolve(root,'styles.css'))).digest('hex').slice(0,12);
 const escape = value => value.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;');
 const logoPath = 'assets/meliksah-logo-transparent.png';
 const brand = `<img src="${logoPath}" width="58" height="58" alt=""><span>MELİKŞAH<small>AVIATION</small></span>`;
@@ -39,7 +41,7 @@ ${isAtlas ? `  <link rel="icon" href="assets/ylsy-atlas-v405.ico" type="image/x-
   <link rel="icon" href="assets/favicon-192.png" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" sizes="180x180">
   <link rel="icon" href="assets/favicon-transparent-v2.svg" type="image/svg+xml" sizes="any">`}
-  <link rel="stylesheet" href="styles.css?v=atlas-405-20261209">
+  <link rel="stylesheet" href="styles.css?v=${cssVersion}">
   <script type="application/ld+json">${JSON.stringify(schema)}</script>
 ${appSchema?`  <script type="application/ld+json">${JSON.stringify(appSchema)}</script>`:""}
   <script src="script.js" defer></script>
