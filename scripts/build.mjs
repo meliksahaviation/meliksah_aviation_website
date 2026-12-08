@@ -14,7 +14,7 @@ function render(page) {
   const shareImage = isAtlas ? site.atlas.icon : logoPath;
   const canonical = `${site.url}/${page.file==='index.html'?'':page.file}`;
   const schema = { '@context':'https://schema.org', '@type':'Organization', name:site.name, url:site.url, email:site.email, logo:`${site.url}/${logoPath}` };
-  const appSchema = isAtlas ? {'@context':'https://schema.org','@type':'SoftwareApplication',name:site.atlas.title,softwareVersion:site.atlas.version,applicationCategory:'EducationalApplication',operatingSystem:'Windows, Android, iOS',url:site.url+'/ylsy-atlas.html',image:site.url+'/'+site.atlas.icon} : null;
+  const appSchema = isAtlas ? {'@context':'https://schema.org','@type':'SoftwareApplication',name:site.atlas.title,softwareVersion:site.atlas.version,applicationCategory:'EducationalApplication',operatingSystem:'Windows, Android, iOS',url:site.url+'/ylsy-atlas.html',image:site.url+'/'+site.atlas.icon,offers:{'@type':'Offer',price:'0',priceCurrency:'USD'}} : null;
   return `<!doctype html>
 <html lang="tr">
 <head>
