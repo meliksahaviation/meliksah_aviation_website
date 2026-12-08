@@ -39,7 +39,7 @@ Yeni ürün veya çalışma alanı için önce `src/site.mjs` içeriğini, ardı
 
 YLSY Atlas 4.0.5 özellik metinleri Windows, Android ve iOS kaynaklarıyla karşılaştırılmıştır (9 Aralık 2026). Atlas Ağı özellikleri Android ve iOS kapsamında anlatılır. Uygulamanın tanıtımı ve gizlilik metni kaynak değişiklikleriyle birlikte güncellenmelidir. Aktif ağ deposu Firestore’dur; hazırlanan D1 geçişi ve etkin olmayan R2 deposu aktif hizmet olarak sunulmaz. Doğrulanmış mağaza bağlantısı, fiyat veya dağıtım URL'si olmadığı için erişim talebi iletişime yönlendirilir. Bu bilgiler kesinleştiğinde ürün sayfasına eklenebilir.
 
-İletişim aracı veri saklamaz veya sunucuya mesaj göndermez. Seçilen konu ve metinle kullanıcının e-posta uygulamasında bir taslak açar. Kopyalama yardımcı özelliği güvenli bağlamda Clipboard API kullanır; kullanılamazsa adresi metin olarak gösterir.
+Destek sayfası yalnızca teknik destek ve hesap/veri taleplerine yöneliktir. Konu bağlantıları e-posta uygulamasını açar; sitede destek formu veya iş birliği/satış çağrısı bulunmaz. Gizlilik talepleri için iletişim adresi politikalarda korunur.
 
 ## Yayın
 

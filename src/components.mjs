@@ -4,10 +4,6 @@ export const button = (text, href, tone='dark') => `<a class="button button-${to
 export const eyebrow = text => `<p class="eyebrow">${text}</p>`;
 export const pageHead = (label, title, description) => `<section class="page-head"><div class="wrap"><nav class="breadcrumb" aria-label="İçerik yolu"><a href="index.html">Ana sayfa</a><span aria-hidden="true">/</span><span>${label}</span></nav>${eyebrow(label)}<h1>${title}</h1><p class="lede">${description}</p></div></section>`;
 
-export function contactBand() {
-  return `<section class="contact-band"><div class="wrap contact-band-inner"><div>${eyebrow('İLETİŞİM VE İŞ BİRLİĞİ')}<h2>Birlikte geliştirelim.</h2><p>Mühendislik, araştırma veya dijital ürünler üzerine bir fikriniz varsa konuşalım.</p></div>${button('Bizimle iletişime geçin','iletisim.html','light')}</div></section>`;
-}
-
 export function productShowcase({ compact=false }={}) {
   const productTitle = compact ? 'h2' : 'h3';
   const heading = compact ? '' : `<div class="section-heading"><div>${eyebrow('DİJİTAL ÜRÜNLER')}<h2>Dijital ürünlerimiz.</h2></div><p class="section-intro">Belirli kullanıcı ihtiyaçlarına yönelik yazılımlar geliştiriyoruz. YLSY Atlas, başvuru hazırlığını ve bursiyer topluluğunu bir araya getiren ürünümüz.</p></div>`;

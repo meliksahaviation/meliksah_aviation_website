@@ -49,15 +49,15 @@ ${appSchema?`  <script type="application/ld+json">${JSON.stringify(appSchema)}</
 <body class="${page.file==='index.html'?'home':'inner-page'}">
   <a class="skip-link" href="#main">İçeriğe geç</a>
   <header class="site-header">
-    <div class="utility-bar"><div class="wrap"><span>HAVACILIK · MOTOR TEKNOLOJİLERİ · YAZILIM</span><a href="mailto:${site.email}">${site.email}</a></div></div>
+    <div class="utility-bar"><div class="wrap"><span>HAVACILIK · MOTOR TEKNOLOJİLERİ · YAZILIM</span></div></div>
     <div class="wrap header-inner">
       <a class="brand" href="index.html" aria-label="Melikşah Aviation ana sayfa">${brand}</a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Menüyü aç"><span></span><span></span></button>
-      <nav id="main-nav" class="main-nav" aria-label="Ana menü">${nav}<a class="nav-contact" href="iletisim.html"${page.file==='iletisim.html'?' aria-current="page"':''}>İletişim</a></nav>
+      <nav id="main-nav" class="main-nav" aria-label="Ana menü">${nav}<a class="nav-contact" href="iletisim.html"${page.file==='iletisim.html'?' aria-current="page"':''}>Destek</a></nav>
     </div>
   </header>
   <main id="main" tabindex="-1">${page.content}</main>
-  <footer class="site-footer"><div class="wrap"><div class="footer-grid"><div class="footer-identity"><a class="brand" href="index.html" aria-label="Melikşah Aviation ana sayfa">${brand}</a><p>Havacılık vizyonu.<br>Ürün geliştirme disiplini.</p><a class="footer-email" href="mailto:${site.email}">${site.email}</a></div><nav aria-label="Çalışma alanları"><h2>Çalışma alanları</h2><a href="calisma-alanlari.html#iha">İnsansız hava sistemleri</a><a href="calisma-alanlari.html#motor">Motor ve itki</a><a href="urunler.html">Dijital ürünler</a></nav><nav aria-label="Ürünler ve kurumsal"><h2>Melikşah Aviation</h2><a href="ylsy-atlas.html">YLSY Atlas</a><a href="hakkimizda.html">Kurumsal</a><a href="iletisim.html">İletişim ve iş birliği</a></nav></div><div class="footer-bottom"><span>© <span data-year>${new Date().getFullYear()}</span> Melikşah Aviation. Tüm hakları saklıdır.</span><a href="gizlilik.html">Gizlilik</a><span>Bağımsız teknoloji girişimi.</span></div></div></footer>
+  <footer class="site-footer"><div class="wrap"><div class="footer-grid"><div class="footer-identity"><a class="brand" href="index.html" aria-label="Melikşah Aviation ana sayfa">${brand}</a><p>Havacılık vizyonu.<br>Ürün geliştirme disiplini.</p></div><nav aria-label="Çalışma alanları"><h2>Çalışma alanları</h2><a href="calisma-alanlari.html#iha">İnsansız hava sistemleri</a><a href="calisma-alanlari.html#motor">Motor ve itki</a><a href="urunler.html">Dijital ürünler</a></nav><nav aria-label="Ürünler ve kurumsal"><h2>Melikşah Aviation</h2><a href="ylsy-atlas.html">YLSY Atlas</a><a href="hakkimizda.html">Kurumsal</a><a href="iletisim.html">Uygulama desteği</a></nav></div><div class="footer-bottom"><span>© <span data-year>${new Date().getFullYear()}</span> Melikşah Aviation. Tüm hakları saklıdır.</span><a href="gizlilik.html">Gizlilik</a><span>Bağımsız teknoloji girişimi.</span></div></div></footer>
 </body>
 </html>
 `;

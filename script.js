@@ -32,30 +32,3 @@ if (toggle && nav) {
   document.addEventListener('click', event => { if (!event.target.closest('.site-header')) closeMenu(); });
   matchMedia('(max-width: 800px)').addEventListener('change', () => closeMenu());
 }
-const copyButton = document.querySelector('[data-copy-email]');
-if (copyButton) {
-  copyButton.addEventListener('click', async () => {
-    const status = document.querySelector('.copy-status');
-    try {
-      await navigator.clipboard.writeText(copyButton.dataset.copyEmail);
-      status.textContent = 'E-posta adresi kopyalandı.';
-    } catch {
-      status.textContent = 'Adresi seçip kopyalayabilirsiniz: ' + copyButton.dataset.copyEmail;
-    }
-  });
-}
-const contactForm = document.querySelector('#contact-form');
-if (contactForm) {
-  const topic = document.querySelector('#contact-topic');
-  const requestedTopic = new URLSearchParams(location.search).get('konu');
-  if ([...topic.options].some(option => option.value === requestedTopic)) topic.value = requestedTopic;
-  contactForm.addEventListener('submit', event => {
-    event.preventDefault();
-    const label = topic.options[topic.selectedIndex].text;
-    const message = document.querySelector('#contact-message').value.trim();
-    const subject = encodeURIComponent('Melikşah Aviation | ' + label);
-    const body = encodeURIComponent('Merhaba,\n\n' + (message || label + ' hakkında bilgi almak istiyorum.') + '\n\n');
-    document.querySelector('#contact-status').textContent = 'E-posta uygulamanızda taslağı kontrol edip gönderebilirsiniz. Açılmadıysa doğrudan info@meliksahaviation.com adresine yazın.';
-    window.location.href = 'mailto:info@meliksahaviation.com?subject=' + subject + '&body=' + body;
-  });
-}
