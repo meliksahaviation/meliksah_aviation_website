@@ -10,8 +10,11 @@ const logoPath = 'assets/meliksah-logo-transparent.png';
 const brand = `<img src="${logoPath}" width="58" height="58" alt=""><span>MELİKŞAH<small>AVIATION</small></span>`;
 function render(page) {
   const nav = site.nav.map(([label,href])=>`<a href="${href}"${page.file===href || (page.file==='ylsy-atlas.html' && href==='urunler.html')?' aria-current="page"':''}>${label}</a>`).join('');
+  const isAtlas = page.file.startsWith('ylsy-atlas');
+  const shareImage = isAtlas ? site.atlas.icon : logoPath;
   const canonical = `${site.url}/${page.file==='index.html'?'':page.file}`;
   const schema = { '@context':'https://schema.org', '@type':'Organization', name:site.name, url:site.url, email:site.email, logo:`${site.url}/${logoPath}` };
+  const appSchema = isAtlas ? {'@context':'https://schema.org','@type':'SoftwareApplication',name:site.atlas.title,softwareVersion:site.atlas.version,applicationCategory:'EducationalApplication',operatingSystem:'Windows, Android, iOS',url:site.url+'/ylsy-atlas.html',image:site.url+'/'+site.atlas.icon} : null;
   return `<!doctype html>
 <html lang="tr">
 <head>
@@ -28,14 +31,17 @@ ${page.noindex?'  <meta name="robots" content="noindex">':''}
   <meta property="og:title" content="${escape(page.title)}">
   <meta property="og:description" content="${escape(page.description)}">
   <meta property="og:url" content="${canonical}">
-  <meta property="og:image" content="${site.url}/${logoPath}">
+  <meta property="og:image" content="${site.url}/${shareImage}">
   <meta name="twitter:card" content="summary">
-  <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+${isAtlas ? `  <link rel="icon" href="assets/ylsy-atlas-v405.ico" type="image/x-icon">
+  <link rel="icon" href="${site.atlas.icon}" type="image/png" sizes="512x512">
+  <link rel="apple-touch-icon" href="${site.atlas.icon}">` : `  <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="assets/favicon-192.png" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" sizes="180x180">
-  <link rel="icon" href="assets/favicon-transparent-v2.svg" type="image/svg+xml" sizes="any">
-  <link rel="stylesheet" href="styles.css?v=${page.file==='ylsy-atlas-gizlilik.html'?'atlas-privacy-20261130':'4'}">
+  <link rel="icon" href="assets/favicon-transparent-v2.svg" type="image/svg+xml" sizes="any">`}
+  <link rel="stylesheet" href="styles.css?v=atlas-405-20261209">
   <script type="application/ld+json">${JSON.stringify(schema)}</script>
+${appSchema?`  <script type="application/ld+json">${JSON.stringify(appSchema)}</script>`:""}
   <script src="script.js" defer></script>
 </head>
 <body class="${page.file==='index.html'?'home':'inner-page'}">

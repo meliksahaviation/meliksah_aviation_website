@@ -8,6 +8,7 @@ Bağımlılıksız Node.js statik üretim yapısı. Sayfalar tam HTML olarak ür
 
 - `src/site.mjs`: marka, menü, çalışma alanları ve ürün bilgileri
 - `src/pages.mjs`: sayfa içerikleri
+- `src/atlas-privacy.mjs`: Türkçe ve İngilizce uygulama gizlilik politikası
 - `src/components.mjs`: ortak başlıklar, ürün sunumu ve içerik bileşenleri
 - `scripts/build.mjs`: ortak şablon, SEO, sitemap ve HTML üretimi
 - `styles.css`: ortak tasarım sistemi ve duyarlı düzen
@@ -30,13 +31,13 @@ npm run preview
 
 ## Sayfalar
 
-Ana sayfa, çalışma alanları, ürünler, YLSY Atlas, hakkımızda, iletişim, gizlilik ve 404. Her sayfanın ayrı başlığı, açıklaması, canonical ve paylaşım meta verisi vardır. `sitemap.xml` ve `robots.txt` üretimde güncellenir.
+Ana sayfa, çalışma alanları, ürünler, YLSY Atlas, uygulama gizlilik politikası, hakkımızda, iletişim, site gizliliği ve 404. Her sayfanın ayrı başlığı, açıklaması, canonical ve paylaşım meta verisi vardır. `sitemap.xml` ve `robots.txt` üretimde güncellenir.
 
 ## İçerik güncelleme
 
 Yeni ürün veya çalışma alanı için önce `src/site.mjs` içeriğini, ardından gerektiğinde `src/pages.mjs` içindeki sayfaları güncelleyin. Yeni sayfayı `pages` listesine ve önizleme sunucusundaki `allowedRoot` listesine ekleyin. `build` ve `check` komutlarını çalıştırın. Üretilen HTML'i elle düzenlemeyin; yeniden üretimde üzerine yazılır.
 
-YLSY Atlas özellik metinleri mevcut masaüstü projesinin README belgesine dayanır. Doğrulanmış mağaza bağlantısı, fiyat veya dağıtım URL'si olmadığı için erişim talebi iletişime yönlendirilir. Bu bilgiler kesinleştiğinde ürün sayfasına eklenebilir.
+YLSY Atlas 4.0.5 özellik metinleri Windows, Android ve iOS kaynaklarıyla karşılaştırılmıştır (9 Aralık 2026). Atlas Ağı özellikleri Android ve iOS kapsamında anlatılır. Uygulamanın tanıtımı ve gizlilik metni kaynak değişiklikleriyle birlikte güncellenmelidir. Aktif ağ deposu Firestore’dur; hazırlanan D1 geçişi ve etkin olmayan R2 deposu aktif hizmet olarak sunulmaz. Doğrulanmış mağaza bağlantısı, fiyat veya dağıtım URL'si olmadığı için erişim talebi iletişime yönlendirilir. Bu bilgiler kesinleştiğinde ürün sayfasına eklenebilir.
 
 İletişim aracı veri saklamaz veya sunucuya mesaj göndermez. Seçilen konu ve metinle kullanıcının e-posta uygulamasında bir taslak açar. Kopyalama yardımcı özelliği güvenli bağlamda Clipboard API kullanır; kullanılamazsa adresi metin olarak gösterir.
 
@@ -44,7 +45,7 @@ YLSY Atlas özellik metinleri mevcut masaüstü projesinin README belgesine daya
 
 Mevcut GitHub Pages yapısı korunur. Depo kökündeki HTML, CSS, JS, `assets/`, `sitemap.xml`, `robots.txt`, `.nojekyll` ve `CNAME` dosyaları yayımlanacak dosyalardır. `CNAME`, `www.meliksahaviation.com` değerini korur. Alan adı değişirse `src/site.mjs` içindeki `url` değerini de değiştirip yeniden üretin.
 
-Google Workspace e-posta hizmetiyle ilişkili mevcut DNS kayıtlarını koruyun. Bu çalışma DNS, uzak depo veya canlı yayında değişiklik yapmaz. Analitik, üyelik, ödeme veya sunucuya gönderilen form eklenecekse ilgili altyapı ve veri açıklamaları ayrıca hazırlanmalıdır.
+Google Workspace e-posta hizmetiyle ilişkili mevcut DNS kayıtlarını koruyun. Yayın, GitHub Pages ana dalından yapılır; DNS kayıtları bu içerik güncellemesinde değiştirilmez. Analitik, üyelik, ödeme veya sunucuya gönderilen form eklenecekse ilgili altyapı ve veri açıklamaları ayrıca hazırlanmalıdır.
 
 ## Şeffaf marka varlıkları
 

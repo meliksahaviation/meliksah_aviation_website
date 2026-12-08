@@ -366,3 +366,6 @@ select{appearance:none;padding-right:42px}
 .page-head .privacy-language{border-bottom-color:#ffffff30}
 .page-head .privacy-language a{color:#dce8f5}
 .page-head .privacy-language a:hover{color:#fff}
+
+/* Long policy paragraphs remain readable on narrow screens. */
+.prose[lang] p{text-align:start;hyphens:auto}.prose[lang] section{scroll-margin-top:100px}.prose[lang] code{overflow-wrap:anywhere;font-size:.9em}

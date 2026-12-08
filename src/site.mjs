@@ -14,12 +14,16 @@ export const site = {
   ],
   atlas: {
     title: 'YLSY Atlas',
-    description: 'YLSY ve akademik hazırlık süreciniz için kayıtları, belgeleri ve çalışma planını bir arada tutan dijital çalışma alanı.',
+    version: '4.0.5',
+    icon: 'assets/ylsy-atlas-v405.png',
+    description: 'Başvuru hazırlığınızı düzenleyin; Android ve iOS’taki Atlas Ağı ile bursiyerler ve mezunlarla bağlantı kurun.',
     features: [
-      ['Kayıt ve planlama', 'Akademik hazırlık kayıtlarınızı ve takvim hatırlatmalarınızı aynı çalışma alanında düzenleyin.'],
+      ['Başvuru kontrol paneli', 'Üniversiteleri, danışmanları, başvuruları, görevleri ve yaklaşan tarihleri tek çalışma alanında takip edin.'],
       ['Belge çalışma alanı', 'Belgelerinizi hazırlamak ve çalışmalarınızı düzenlemek için belge stüdyosunu kullanın.'],
-      ['Dil çalışmaları', 'Dil araçları ve yazma çalışmalarıyla akademik hazırlığınızı destekleyin.'],
-      ['Google Drive yedekleme', 'Çalışma alanınız için Google Drive yedekleme seçeneklerinden yararlanın.']
+      ['Dil ve araştırma araçları', 'İngilizce ve IELTS çalışmalarınızı, sözlük ve notlarınızı düzenleyin. İsteğe bağlı Gemini araçlarıyla yazma ve uygunluk araştırması yapın.'],
+      ['Google Drive yedekleme', 'Google hesabınızı bağlayıp yedekleme klasörünü seçin; kişisel çalışma alanınızı yedekleyin ve cihazlar arasında geri yükleyin.'],
+      ['Atlas Ağı · Android ve iOS', 'REBUS doğrulamasıyla bursiyer ve mezun profillerini keşfedin; bağlantı kurun, fotoğraflı gönderiler paylaşın ve etkileşimde bulunun.'],
+      ['Mesajlaşma ve gruplar · Android ve iOS', 'Bağlantılarınızla ve gruplarınızla mesajlaşın; fotoğraf, belge, kişi, konum ve anket paylaşın. Bildirim tercihlerinizi yönetin.']
     ]
   }
 };
