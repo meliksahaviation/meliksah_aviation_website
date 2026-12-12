@@ -15,7 +15,7 @@ export const site = {
   atlas: {
     title: 'Astra',
     version: '4.0.5',
-    icon: 'assets/astra-v405.png',
+    icon: 'assets/astra-app-icon.png',
     description: 'Android ve iOS’ta akademik topluluğa katılın. YLSY Başvuru Takibi ile üniversite, danışman, belge ve görevlerinizi düzenleyin.',
     features: [
       ['Başvuru kontrol paneli', 'Üniversiteleri, danışmanları, başvuruları, görevleri ve yaklaşan tarihleri tek çalışma alanında takip edin.'],

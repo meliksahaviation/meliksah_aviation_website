@@ -4,8 +4,8 @@ import { fileURLToPath } from 'node:url';
 import { resolve, dirname, extname, relative, sep } from 'node:path';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const port = Number(process.env.PORT || 4173);
-const types = {'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.svg':'image/svg+xml','.png':'image/png','.jpg':'image/jpeg','.xml':'application/xml; charset=utf-8','.txt':'text/plain; charset=utf-8'};
-const allowedRoot = new Set(['index.html','calisma-alanlari.html','urunler.html','astra.html','astra-gizlilik.html','hakkimizda.html','astra-destek.html','gizlilik.html','404.html','styles.css','script.js','robots.txt','sitemap.xml']);
+const types = {'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.svg':'image/svg+xml','.png':'image/png','.ico':'image/x-icon','.jpg':'image/jpeg','.xml':'application/xml; charset=utf-8','.txt':'text/plain; charset=utf-8'};
+const allowedRoot = new Set(['index.html','calisma-alanlari.html','urunler.html','astra.html','privacy_policy.html','astra-gizlilik.html','hakkimizda.html','astra-support.html','astra-destek.html','gizlilik.html','404.html','styles.css','script.js','robots.txt','sitemap.xml']);
 const server = createServer(async (req,res) => {
   try {
     if (!['GET','HEAD'].includes(req.method)) { res.writeHead(405, {'Allow':'GET, HEAD'}); return res.end(); }
