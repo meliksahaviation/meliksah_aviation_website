@@ -1,6 +1,6 @@
 # Melikşah Aviation
 
-İHA sistemleri, motor ve itki araştırmaları ve dijital ürünleri kapsayan Türkçe kurumsal site. YLSY Atlas, akademik hazırlık ürünü olarak ayrı bir sayfada sunulur.
+İHA sistemleri, motor ve itki araştırmaları ve dijital ürünleri kapsayan Türkçe kurumsal site. Astra, akademik hazırlık ürünü olarak ayrı bir sayfada sunulur.
 
 ## Mimari
 
@@ -13,7 +13,7 @@ Bağımlılıksız Node.js statik üretim yapısı. Sayfalar tam HTML olarak ür
 - `scripts/build.mjs`: ortak şablon, SEO, sitemap ve HTML üretimi
 - `styles.css`: ortak tasarım sistemi ve duyarlı düzen
 - `script.js`: erişilebilir mobil menü ve iletişim yardımcıları
-- `assets/`: özgün marka logosu ve YLSY Atlas simgesi
+- `assets/`: özgün marka logosu ve Astra simgesi
 
 ## Geliştirme
 
@@ -31,13 +31,13 @@ npm run preview
 
 ## Sayfalar
 
-Ana sayfa, çalışma alanları, ürünler, YLSY Atlas, uygulama gizlilik politikası, hakkımızda, iletişim, site gizliliği ve 404. Her sayfanın ayrı başlığı, açıklaması, canonical ve paylaşım meta verisi vardır. `sitemap.xml` ve `robots.txt` üretimde güncellenir.
+Ana sayfa, çalışma alanları, ürünler, Astra, uygulama gizlilik politikası, hakkımızda, iletişim, site gizliliği ve 404. Her sayfanın ayrı başlığı, açıklaması, canonical ve paylaşım meta verisi vardır. `sitemap.xml` ve `robots.txt` üretimde güncellenir.
 
 ## İçerik güncelleme
 
 Yeni ürün veya çalışma alanı için önce `src/site.mjs` içeriğini, ardından gerektiğinde `src/pages.mjs` içindeki sayfaları güncelleyin. Yeni sayfayı `pages` listesine ve önizleme sunucusundaki `allowedRoot` listesine ekleyin. `build` ve `check` komutlarını çalıştırın. Üretilen HTML'i elle düzenlemeyin; yeniden üretimde üzerine yazılır.
 
-YLSY Atlas 4.0.5 özellik metinleri Windows, Android ve iOS kaynaklarıyla karşılaştırılmıştır (9 Aralık 2026). Atlas Ağı özellikleri Android ve iOS kapsamında anlatılır. Uygulamanın tanıtımı ve gizlilik metni kaynak değişiklikleriyle birlikte güncellenmelidir. Aktif ağ deposu Firestore’dur; hazırlanan D1 geçişi ve etkin olmayan R2 deposu aktif hizmet olarak sunulmaz. Doğrulanmış mağaza bağlantısı, fiyat veya dağıtım URL'si olmadığı için erişim talebi iletişime yönlendirilir. Bu bilgiler kesinleştiğinde ürün sayfasına eklenebilir.
+Astra 4.0.5 özellik metinleri Windows, Android ve iOS kaynaklarıyla karşılaştırılmıştır (12 Aralık 2026). Astra sosyal ağı özellikleri Android ve iOS kapsamında anlatılır. Uygulamanın tanıtımı ve gizlilik metni kaynak değişiklikleriyle birlikte güncellenmelidir. Aktif ağ deposu Firestore’dur; hazırlanan D1 geçişi ve etkin olmayan R2 deposu aktif hizmet olarak sunulmaz. Doğrulanmış mağaza bağlantısı, fiyat veya dağıtım URL'si olmadığı için erişim talebi iletişime yönlendirilir. Bu bilgiler kesinleştiğinde ürün sayfasına eklenebilir.
 
 Destek sayfası yalnızca teknik destek ve hesap/veri taleplerine yöneliktir. Konu bağlantıları e-posta uygulamasını açar; sitede destek formu veya iş birliği/satış çağrısı bulunmaz. Gizlilik talepleri için iletişim adresi politikalarda korunur.
 
@@ -55,4 +55,4 @@ Sekme simgesi `assets/favicon-transparent-v2.svg` dosyasıdır. Bu dosya aynı P
 
 ## Kurumsal tasarım yönü
 
-Site koyu lacivert kurumsal başlıklar, sade tipografi, açık çalışma alanı ayrımları ve gerçek ürün kimlikleri üzerine kuruludur. Ana ekranda kullanıcının onaylı özgün logosu bulunur. İHA veya motor fotoğrafı, yapay zekâ ile üretilmiş araç, tesis görseli ya da temsili ürün arayüzü kullanılmaz. Fotoğraf eklenecekse gerçek, kullanımı izinli ve bağlamı doğrulanmış içerik olmalıdır. İHA/motor çalışma alanlarının araştırma aşaması açıkça belirtilir. YLSY Atlas akademik hazırlık ürünü olarak ayrı konumlandırılır.
+Site koyu lacivert kurumsal başlıklar, sade tipografi, açık çalışma alanı ayrımları ve gerçek ürün kimlikleri üzerine kuruludur. Ana ekranda kullanıcının onaylı özgün logosu bulunur. İHA veya motor fotoğrafı, yapay zekâ ile üretilmiş araç, tesis görseli ya da temsili ürün arayüzü kullanılmaz. Fotoğraf eklenecekse gerçek, kullanımı izinli ve bağlamı doğrulanmış içerik olmalıdır. İHA/motor çalışma alanlarının araştırma aşaması açıkça belirtilir. Astra akademik hazırlık ürünü olarak ayrı konumlandırılır.
