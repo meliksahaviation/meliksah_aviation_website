@@ -53,11 +53,11 @@ ${appSchema?`  <script type="application/ld+json">${JSON.stringify(appSchema)}</
     <div class="wrap header-inner">
       <a class="brand" href="index.html" aria-label="Melikşah Aviation ana sayfa">${brand}</a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Menüyü aç"><span></span><span></span></button>
-      <nav id="main-nav" class="main-nav" aria-label="Ana menü">${nav}<a class="nav-contact" href="iletisim.html"${page.file==='iletisim.html'?' aria-current="page"':''}>Destek</a></nav>
+      <nav id="main-nav" class="main-nav" aria-label="Ana menü">${nav}<a class="nav-contact" href="astra-destek.html"${page.file==='astra-destek.html'?' aria-current="page"':''}>Destek</a></nav>
     </div>
   </header>
   <main id="main" tabindex="-1">${page.content}</main>
-  <footer class="site-footer"><div class="wrap"><div class="footer-grid"><div class="footer-identity"><a class="brand" href="index.html" aria-label="Melikşah Aviation ana sayfa">${brand}</a><p>Havacılık vizyonu.<br>Ürün geliştirme disiplini.</p></div><nav aria-label="Çalışma alanları"><h2>Çalışma alanları</h2><a href="calisma-alanlari.html#iha">İnsansız hava sistemleri</a><a href="calisma-alanlari.html#motor">Motor ve itki</a><a href="urunler.html">Dijital ürünler</a></nav><nav aria-label="Ürünler ve kurumsal"><h2>Melikşah Aviation</h2><a href="astra.html">Astra</a><a href="hakkimizda.html">Kurumsal</a><a href="iletisim.html">Uygulama desteği</a></nav></div><div class="footer-bottom"><span>© <span data-year>${new Date().getFullYear()}</span> Melikşah Aviation. Tüm hakları saklıdır.</span><a href="gizlilik.html">Gizlilik</a><span>Bağımsız teknoloji girişimi.</span></div></div></footer>
+  <footer class="site-footer"><div class="wrap"><div class="footer-grid"><div class="footer-identity"><a class="brand" href="index.html" aria-label="Melikşah Aviation ana sayfa">${brand}</a><p>Havacılık vizyonu.<br>Ürün geliştirme disiplini.</p></div><nav aria-label="Çalışma alanları"><h2>Çalışma alanları</h2><a href="calisma-alanlari.html#iha">İnsansız hava sistemleri</a><a href="calisma-alanlari.html#motor">Motor ve itki</a><a href="urunler.html">Dijital ürünler</a></nav><nav aria-label="Ürünler ve kurumsal"><h2>Melikşah Aviation</h2><a href="astra.html">Astra</a><a href="hakkimizda.html">Kurumsal</a><a href="astra-destek.html">Uygulama desteği</a></nav></div><div class="footer-bottom"><span>© <span data-year>${new Date().getFullYear()}</span> Melikşah Aviation. Tüm hakları saklıdır.</span><a href="gizlilik.html">Gizlilik</a><span>Bağımsız teknoloji girişimi.</span></div></div></footer>
 </body>
 </html>
 `;
@@ -75,6 +75,7 @@ console.log(`${pages.length} sayfa, sitemap.xml ve robots.txt oluşturuldu.`);
 for (const [previous, current] of [
   ['ylsy-atlas.html', 'astra.html'],
   ['ylsy-atlas-gizlilik.html', 'astra-gizlilik.html'],
+  ['iletisim.html', 'astra-destek.html'],
 ]) {
   await writeFile(resolve(root, previous), `<!doctype html>
 <html lang="tr"><head><meta charset="utf-8"><title>Astra</title>
